@@ -1,38 +1,121 @@
-.App {
-  text-align: center;
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  color: #222;
+  transition: all 0.3s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* ===== APP CONTAINER ===== */
+.container {
+  margin-top: 25px;
+  padding: 15px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* ===== NAVBAR ===== */
+.navbar {
+  padding: 12px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* ===== TEXTAREA ===== */
+textarea.form-control {
+  border-radius: 12px !important;
+  padding: 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  transition: 0.3s ease;
+}
+
+textarea.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.25);
+}
+
+/* ===== BUTTONS ===== */
+button.btn {
+  border-radius: 8px !important;
+  padding: 8px 14px;
+  transition: all 0.2s ease;
+}
+
+button.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== TEXT SUMMARY BOX ===== */
+.container h2 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* ===== ACCORDION (ABOUT PAGE) ===== */
+.accordion-item {
+  border-radius: 10px !important;
+  overflow: hidden;
+  margin-bottom: 10px;
+  border: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.accordion-button {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0d6efd;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* ===== DARK MODE (clean version) ===== */
+.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dark-mode .container {
+  color: #f1f1f1;
+}
+
+.dark-mode textarea {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+}
+
+.dark-mode .accordion-button {
+  background-color: #1f1f1f;
+  color: white;
+}
+
+.dark-mode .accordion-body {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+/* ===== SMALL ANIMATIONS ===== */
+h1, h2 {
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
 }
